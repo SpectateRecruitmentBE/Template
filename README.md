@@ -19,17 +19,17 @@ http://localhost:8000/api/events
 ## 2. When creating an event, the Logos property of the event needs to be populated with logo links associated with the teams participating in the event.
 
 The links are available via a free third party API documented here https://www.thesportsdb.com/free_sports_api
-The endpoint is: **www.thesportsdb.com/api/v1/json/3/searchteams.php?t=<QUERY>** (search for team by name) and the relevant key in the response is **strLogo.**.
+The endpoint is: **www.thesportsdb.com/api/v1/json/123/searchteams.php?t=<QUERY>** (search for team by name) and the relevant key in the response is **strLogo.**.
 
 **Example:**.
 Event name: "Arsenal v Leeds";
 Requests to the sportsdb service:
 
-**GET www.thesportsdb.com/api/v1/json/3/searchteams.php?t=Arsenal**
+**GET www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Arsenal**
 
 and
 
-**GET www.thesportsdb.com/api/v1/json/3/searchteams.php?t=Leeds**
+**GET www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Leeds**
 
 Format of stored data in logos: 
 
